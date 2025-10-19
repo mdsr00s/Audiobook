@@ -1,0 +1,61 @@
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(
+        to bottom,
+        hsl(141deg 75% 15%),
+        hsl(141deg 75% 5%)
+    );
+    min-height: 100dvh;
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    flex-direction: column;
+}
+
+#informacoes-faixa{
+    margin: 1rem 0 1rem 0;
+}
+
+#nome-autor{
+
+    margin-left: 1rem;
+    padding-top: 5px;
+}
+
+.container-botoes{
+    display: flex;
+    justify-content: space-evenly;
+    width: 30%;
+    cursor: pointer;
+}
+
+#anterior, #proximo{
+    width: 40px;
+}
+
+#play-pause{
+    width: 60px;
+}
+
+.pause{
+    display: none;
+}
+
+.tocando .play{
+    display: none;
+}
+
+.tocando .pause{
+    display: block;
+}
